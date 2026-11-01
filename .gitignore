@@ -1,9 +1,26 @@
+# Virtual environment
 venv/
+.venv/
+
+# Python generated files
 __pycache__/
 *.py[cod]
+*.log
 
+# Environment variables and secrets
 .env
+.env.*
 
+# Testing
+.pytest_cache/
+
+# Jupyter
 .ipynb_checkpoints/
 
-.vscode/
+# Editor settings
+.vscode/
+
+# Generated data and logs
+data/processed/cleaned_online_retail.csv
+logs/
+!.env.example
