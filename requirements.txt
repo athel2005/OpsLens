@@ -11,3 +11,5 @@ uvicorn
 pydantic
 pytest
 python-dotenv
+scikit-learn
+joblib
